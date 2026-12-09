@@ -226,13 +226,21 @@ This configuration uses a minibatch size of 16 and 16 accumulation steps, also g
 ## BibTeX
 
 ```bibtex
-@misc{ji2026symtrellis,
-  title={{SymTRELLIS}: Symmetry-Enforced Voxel Latents for 3D Generation},
-  author={Guangda Ji and Qimin Chen and Qinchan Li and Mingrui Zhao and Kai Wang and Hao Zhang},
-  year={2026},
-  eprint={2606.04108},
-  archivePrefix={arXiv},
-  primaryClass={cs.GR},
-  url={https://arxiv.org/abs/2606.04108}
+@inproceedings{10.1145/3829340.3842157,
+  author = {Ji, Guangda and Chen, Qimin and Li, Qinchan and Zhao, Mingrui and Wang, Kai and Zhang, Hao},
+  title = {SymTRELLIS: Symmetry-Enforced Voxel Latents for 3D Generation},
+  year = {2026},
+  isbn = {9798400728426},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3829340.3842157},
+  doi = {10.1145/3829340.3842157},
+  abstract = {Single-view 3D generative models have achieved impressive visual quality, yet they are not designed to satisfy structural or functional requirements, and in practice, often fall short. Symmetry is one such requirement: violations, even subtle ones, on symmetry can render a model physically unusable. We present SymTRELLIS, a method that enforces arbitrary finite point group symmetries (rotational, reflectional, and polyhedral) during the flow-based 3D generation of TRELLIS.2, without retraining the underlying VAE or flow model. Our key idea is to approximate the latent-space action of spatial transformations as a learned linear operator on voxel latents, implemented as a lightweight spatial-transform latent mapper trained on generic, non-symmetric 3D data. At generation time, we enforce symmetry by averaging predicted flow velocities across all symmetry-equivalent transformations at each ODE step, a process we call velocity symmetrization. The symmetry specification can be estimated automatically from an initial TRELLIS.2 generation or supplied by the user, enabling deliberate fold manipulation beyond what the input image suggests. On a curated benchmark of 266 strictly symmetric objects spanning 2- to 20-fold rotations and polyhedral symmetry groups, SymTRELLIS substantially reduces all symmetry error metrics compared to TRELLIS.2, Hunyuan3D-2.1, and TripoSG, while maintaining reconstruction accuracy comparable to the base model. Code and data are at symtrellis.github.io.},
+  booktitle = {Proceedings of the SIGGRAPH Asia 2026 Conference Papers},
+  articleno = {227},
+  numpages = {11},
+  keywords = {Single-view 3D reconstruction and generation, symmetry enforcement, velocity symmetrization},
+  location = {Kuala Lumpur, Malaysia},
+  series = {SA Conference Papers '26}
 }
 ```
