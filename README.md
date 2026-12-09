@@ -226,7 +226,7 @@ This configuration uses a minibatch size of 16 and 16 accumulation steps, also g
 ## BibTeX
 
 ```bibtex
-@inproceedings{10.1145/3829340.3842157,
+@inproceedings{ji2026symtrellis,
   author = {Ji, Guangda and Chen, Qimin and Li, Qinchan and Zhao, Mingrui and Wang, Kai and Zhang, Hao},
   title = {SymTRELLIS: Symmetry-Enforced Voxel Latents for 3D Generation},
   year = {2026},
